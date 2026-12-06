@@ -54,7 +54,7 @@ jobs:
         
     - name: Mount Workflow Extensions DMG
       run: |
-        hdiutil attach ./dist/dmg-builds/sdk/Workflow_Extensions_1.0.3.dmg
+        diskutil image attach --readOnly ./dist/dmg-builds/sdk/Workflow_Extensions_1.0.3.dmg
     
     - name: Install Workflow Extensions SDK
       run: |
@@ -70,7 +70,7 @@ jobs:
 
     - name: Unmount Workflow Extensions SDK DMG
       run: |
-        hdiutil detach /Volumes/WorkflowExtensionsSDK
+        diskutil eject /Volumes/WorkflowExtensionsSDK
 
     - name: Check Installed Workflow Extensions SDK Directory
       run: |
