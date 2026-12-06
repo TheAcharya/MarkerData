@@ -122,7 +122,7 @@ CI installs the Workflow Extensions SDK from `SDK/Workflow_Extensions_1.0.3.dmg`
 | Xcode (workflows) | **`Xcode_27.2.0`** (`sudo xcode-select -s /Applications/Xcode_27.2.0.app/...`) |
 | Architecture | `arch=arm64`, `EXCLUDED_ARCHS=x86_64` |
 | PR/push build | `.github/workflows/build.yml` |
-| Test (notarized) builds | `test_build.yml`, `test_build_debug.yml` |
+| Test (notarized) builds | `test_build.yml`, `test_build_debug.yml` (Debug with `ENABLE_DEBUG_DYLIB=NO ENABLE_PREVIEWS=NO`, so the app's and the Workflow Extension's code is in their main executables; otherwise each `*.debug.dylib` and `__preview.dylib` keeps its build signature and notarization rejects it) |
 | Full release + Sparkle appcast | `release_github.yml` |
 | Release without appcast | `release_github_non-appcast.yml` |
 | Refresh bundled CLIs / Pagemaker | `update_airlift_binary.yml`, `update_csv2notion_neo_binary.yml`, `update_pagemaker.yml` |
