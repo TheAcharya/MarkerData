@@ -3,6 +3,16 @@
     <channel>
         <title>Marker Data</title>
         <item>
+        <title>Version 2.2.1</title>
+        <link>https://markerdata.theacharya.co</link>
+        <pubDate>Thu, 10 Dec 2026 11:24:31 +0800</pubDate>
+        <sparkle:version>30</sparkle:version>
+        <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+        <sparkle:releaseNotesLink>https://markerdata.theacharya.co/release-notes-appcast.html</sparkle:releaseNotesLink>
+        <sparkle:fullReleaseNotesLink>https://markerdata.theacharya.co/release-notes/</sparkle:fullReleaseNotesLink>
+        <enclosure url="https://github.com/TheAcharya/MarkerData/releases/download/v2.2.1/Marker-Data_v2.2.1.dmg" length="57455806" type="application/octet-stream" sparkle:edSignature="tXl9UX6dlpOEoUtFxbrRtkayZwJPAmIppM/kZc22uyM6PaDKT+y9nps12IxwIsfxV3/DiZoy/4UFQz0dZ2+7Ag==" />
+    </item><item>
         <title>Version 2.2.0</title>
         <link>https://markerdata.theacharya.co</link>
         <pubDate>Sat, 21 Nov 2026 15:23:11 +0800</pubDate>
