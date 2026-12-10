@@ -64,7 +64,7 @@ public struct ExtractView: View {
             // Quick Settings
             QuickSettingsView()
         }
-        .alert("Failed to exract completely", isPresented: $extractionModel.extractionProgress.showAlert) {
+        .alert("Failed to extract completely", isPresented: $extractionModel.extractionProgress.showAlert) {
             Button("Show Error Details") {
                 openWindow(value: extractionModel.failedTasks)
             }
@@ -186,10 +186,10 @@ public struct ExtractView: View {
                 )
                 
                 VStack(alignment: .leading) {
-                    Text("External File Recieved")
+                    Text("External File Received")
                         .font(.title2)
                     
-                    Text("Select Export Folder to contiue.")
+                    Text("Select Export Folder to continue.")
                         .foregroundStyle(.red)
                 }
                 

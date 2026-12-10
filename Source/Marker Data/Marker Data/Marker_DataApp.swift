@@ -103,7 +103,7 @@ struct Marker_DataApp: App {
             .sheet(isPresented: $showOnboarding) {
                 OnboardingView()
             }
-            .alert("Failed to initialize all Library folders", isPresented: $showLibraryFolderCreationAlert) {}
+            .alert("Failed to initialise all Library folders", isPresented: $showLibraryFolderCreationAlert) {}
             .appDialogIcon()
         }
         // Set fix window size
