@@ -40,7 +40,7 @@ extension MarkerLabelProperties.AlignHorizontal: @retroactive Codable {
         case .left:
             "Left"
         case .center:
-            "Center"
+            "Centre"
         case .right:
             "Right"
         }
@@ -53,7 +53,7 @@ extension MarkerLabelProperties.AlignVertical: @retroactive Codable {
         case .top:
             "Top"
         case .center:
-            "Center"
+            "Centre"
         case .bottom:
             "Bottom"
         }

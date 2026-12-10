@@ -32,7 +32,7 @@ extension ConfigurationSaveError: LocalizedError {
         case .nameTooLong:
             "Name too long"
         case .jsonSerializationError:
-            "Couldn't serialize configurations"
+            "Couldn't serialise configurations"
         case .fileCreationError:
             "Couldn't create configuration file"
         case .nameAlreadyExists:

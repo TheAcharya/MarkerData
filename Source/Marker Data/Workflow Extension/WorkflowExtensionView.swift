@@ -48,7 +48,7 @@ struct WorkflowExtensionView: View {
                 Text("Marker Data")
                     .font(.title)
                 
-                Text("The avant-garde Marker extraction application crafted for Final Cut Pro")
+                Text("The avant-garde marker extraction application crafted for Final Cut Pro")
             }
             
             Spacer()

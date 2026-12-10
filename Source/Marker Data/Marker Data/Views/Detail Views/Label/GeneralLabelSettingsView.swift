@@ -54,7 +54,7 @@ struct GeneralLabelSettingsView: View {
                     }
                 }
                 
-                LabeledContent("Color & Opacity") {
+                LabeledContent("Colour & Opacity") {
                     ColorPickerOpacitySliderForm(
                         color: $settings.store.fontColor,
                         opacity: $settings.store.fontColorOpacity
@@ -97,7 +97,7 @@ struct GeneralLabelSettingsView: View {
                     .disabled(settings.store.isStrokeSizeAuto)
                 }
                 
-                LabeledContent("Color") {
+                LabeledContent("Colour") {
                     ColorWell(selection: $settings.store.strokeColor, supportsOpacity: false)
                         .colorWellStyle(.minimal)
                 }

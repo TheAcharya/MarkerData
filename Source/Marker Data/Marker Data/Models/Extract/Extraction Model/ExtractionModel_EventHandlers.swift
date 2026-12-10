@@ -56,7 +56,7 @@ extension ExtractionModel {
         Task {
             await NotificationManager.sendNotification(
                 taskFinished: false,
-                title: "Recieved External File",
+                title: "Received External File",
                 body: "\(url.path(percentEncoded: false))"
             )
         }
@@ -93,7 +93,7 @@ extension ExtractionModel {
         Task {
             await NotificationManager.sendNotification(
                 taskFinished: false,
-                title: "Recieved External File",
+                title: "Received External File",
                 body: "\(url.path(percentEncoded: false))"
             )
         }
